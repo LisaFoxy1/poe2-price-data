@@ -27,6 +27,9 @@ jobs:
       - name: Generate price data
         run: node scripts/generate-prices.mjs
 
+      - name: Validate price data
+        run: node scripts/validate-prices.mjs
+
       - name: Upload price data
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:

@@ -308,7 +308,7 @@ await writeFile(
 const health = {
   schemaVersion: 1,
   status: "ok",
-  test: true,
+  test: false,
   source: snapshot.source,
   fetchedAt: snapshot.fetchedAt,
   currentLeague: snapshot.currentLeague,
